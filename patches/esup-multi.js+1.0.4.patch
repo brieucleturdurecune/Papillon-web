@@ -1,0 +1,10 @@
+diff --git a/node_modules/esup-multi.js/package.json b/node_modules/esup-multi.js/package.json
+--- a/node_modules/esup-multi.js/package.json
++++ b/node_modules/esup-multi.js/package.json
+@@ -10,7 +10,7 @@
+   "version": "1.0.4",
+   "main": "./dist/index.js",
+-  "module": "./dist/index.mjs",
++  "module": "./dist/index.js",
+   "types": "./dist/index.d.ts",
+   "exports": {
