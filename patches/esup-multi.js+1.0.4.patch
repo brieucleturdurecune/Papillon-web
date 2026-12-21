@@ -1,7 +1,7 @@
 diff --git a/node_modules/esup-multi.js/package.json b/node_modules/esup-multi.js/package.json
 --- a/node_modules/esup-multi.js/package.json
 +++ b/node_modules/esup-multi.js/package.json
-@@ -10,7 +10,7 @@
+@@ -10,5 +10,5 @@
    "version": "1.0.4",
    "main": "./dist/index.js",
 -  "module": "./dist/index.mjs",
